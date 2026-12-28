@@ -1,0 +1,142 @@
+
+name: Technical Task Form
+description: Define a traceable and verifiable implementation task.
+title: "DAI-T-NNN - "
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: Describe the specific objective of this task.
+    validations:
+      required: true
+
+  - type: input
+    id: epic
+    attributes:
+      label: Related Epic
+      placeholder: DAI-EP-XX
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Requirements and References
+      description: Reference applicable requirements, acceptance criteria and technical decisions.
+      placeholder: DAI-RF-XXX, DAI-RNF-XXX, F1-TXX
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Implementation Scope
+      value: |
+        ### In Scope
+        -
+
+        ### Out of Scope
+        -
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Identify prerequisite tasks or decisions.
+
+  - type: textarea
+    id: authorized-files
+    attributes:
+      label: Authorized Files and Directories
+      description: Identify the exact files and directories that may be modified. Complete before implementation.
+
+  - type: textarea
+    id: implementation-plan
+    attributes:
+      label: Proposed Implementation Plan
+      description: Define the implementation steps before changing code.
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Define specific and verifiable completion conditions.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: ai-agent
+    attributes:
+      label: AI Agent and Skill
+      value: |
+        - Agent:
+        - Skill:
+        - Authorized actions:
+        - Restricted actions:
+
+  - type: textarea
+    id: test-plan
+    attributes:
+      label: Test and Verification Plan
+      description: Reference applicable DAI-EV scenarios and describe the planned verification.
+
+  - type: textarea
+    id: actual-results
+    attributes:
+      label: Actual Verification Results
+      description: Record observed results after execution. Do not invent results.
+      value: |
+        - Commands executed:
+        - Expected results:
+        - Actual results:
+        - Verification status:
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks, Blockers and Decisions
+      description: Document identified risks, unresolved problems and new decisions.
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Implementation Evidence
+      value: |
+        - Branch:
+        - Commit:
+        - Pull request:
+        - Test reports:
+        - Documentation:
+
+  - type: textarea
+    id: definition-of-ready
+    attributes:
+      label: Definition of Ready
+      value: |
+        - [ ] Scope and requirements are identified.
+        - [ ] Acceptance criteria are defined.
+        - [ ] Dependencies are completed.
+        - [ ] Authorized files are identified.
+        - [ ] Estimates and permissions are reviewed.
+
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] Acceptance criteria are satisfied.
+        - [ ] Changes remain within the approved scope.
+        - [ ] Required tests have been executed.
+        - [ ] Verification results have been documented.
+        - [ ] No secrets or critical regressions are introduced.
+        - [ ] Relevant documentation has been updated.
+        - [ ] AI-assisted changes have been reviewed.
+        - [ ] Human review has been completed.
+        - [ ] Changes have been integrated or approved.
+        - [ ] Project status has been updated.
