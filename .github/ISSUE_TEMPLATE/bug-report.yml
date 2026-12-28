@@ -1,0 +1,107 @@
+
+name: Bug Report Form
+description: Report an unexpected behavior or software defect.
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Bug Summary
+      description: Provide a clear description of the problem.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Select the technical impact of the defect.
+      options:
+        - Critical
+        - Major
+        - Moderate
+        - Minor
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - Operating system:
+        - Application version:
+        - Branch or commit:
+        - Runtime or browser:
+        - Execution mode:
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs and Evidence
+      description: Provide sanitized logs, screenshots or reproducible test results. Never include API keys, credentials or sensitive data.
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Related Requirements and Tasks
+      description: Reference affected requirements, tasks and verification scenarios.
+
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: Root Cause Analysis
+      description: Complete after investigating the defect. Clearly distinguish confirmed findings from hypotheses.
+
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Resolution
+      description: Describe the implemented correction.
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: Regression and Verification Results
+      description: Record actual test results confirming the correction.
+
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] Defect reproduced or investigation documented.
+        - [ ] Root cause identified where possible.
+        - [ ] Correction implemented.
+        - [ ] Regression test added where applicable.
+        - [ ] Required tests executed successfully.
+        - [ ] No critical regressions introduced.
+        - [ ] Evidence recorded.
+        - [ ] Human review completed.
