@@ -1,0 +1,106 @@
+
+name: Spike Form
+description: Investigate technical uncertainty or evaluate possible solutions.
+title: "[SPIKE] "
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Research Objective
+      description: Describe the uncertainty or technical problem to investigate.
+    validations:
+      required: true
+
+  - type: textarea
+    id: research-questions
+    attributes:
+      label: Research Questions
+      description: Identify the specific questions that must be answered.
+    validations:
+      required: true
+
+  - type: input
+    id: timebox
+    attributes:
+      label: Timebox
+      description: Define the maximum time allocated to this investigation.
+      placeholder: 2 hours
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Related Requirements and Tasks
+      description: Reference applicable requirements, epics, tasks and technical decisions.
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Research Scope
+      value: |
+        ### In Scope
+        -
+
+        ### Out of Scope
+        -
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives to Evaluate
+      description: Identify potential approaches, technologies or configurations.
+
+  - type: textarea
+    id: evaluation-criteria
+    attributes:
+      label: Evaluation Criteria
+      value: |
+        - Technical feasibility
+        - Compatibility
+        - Security
+        - Maintainability
+        - Complexity
+        - Cost
+    validations:
+      required: true
+
+  - type: textarea
+    id: experiment
+    attributes:
+      label: Research and Experiment Plan
+      description: Describe documentation reviews, experiments or proof-of-concept activities.
+
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings and Evidence
+      description: Record verified findings and distinguish them from assumptions.
+
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+      description: Recommend an approach based on the available evidence.
+
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Decision and Follow-up
+      description: Identify decisions requiring approval, ADRs and potential implementation tasks.
+
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] Research questions addressed.
+        - [ ] Timebox respected or extension approved.
+        - [ ] Alternatives evaluated.
+        - [ ] Sources and evidence documented.
+        - [ ] Findings distinguished from assumptions.
+        - [ ] Recommendation recorded.
+        - [ ] Risks and limitations identified.
+        - [ ] Human review completed.
+        - [ ] Follow-up actions identified.
