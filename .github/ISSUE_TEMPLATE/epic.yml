@@ -1,0 +1,103 @@
+name: Epic Form
+description: Define a major functional or technical work grouping.
+title: "DAI-EP-NN - "
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: Describe the main objective of this epic.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-value
+    attributes:
+      label: Expected Value
+      description: Explain the value delivered by completing this epic.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        ### In Scope
+        -
+
+        ### Out of Scope
+        -
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Related Requirements
+      description: Reference the applicable DAI-RF and DAI-RNF identifiers.
+
+  - type: textarea
+    id: user-stories
+    attributes:
+      label: Related User Stories
+      description: Reference applicable DAI-HU identifiers.
+
+  - type: textarea
+    id: implementation-tasks
+    attributes:
+      label: Implementation Tasks
+      description: Reference related implementation tasks.
+      value: |
+        - [ ]
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Identify prerequisite epics or tasks.
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Define specific and verifiable conditions for epic completion.
+    validations:
+      required: true
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and Constraints
+      description: Identify relevant technical and operational risks.
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      value: |
+        - DEVSPEC-000 - Project Master Plan
+        - DEVSPEC-001 - MVP Specification
+        - DEVSPEC-002 - Technical Plan
+        - DEVSPEC-003 - Development Backlog
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add verifiable evidence during implementation and review.
+
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] All mandatory tasks are completed.
+        - [ ] Associated requirements are satisfied.
+        - [ ] Acceptance criteria have been verified.
+        - [ ] Required tests have been executed.
+        - [ ] Documentation has been updated.
+        - [ ] No unresolved critical issues remain.
+        - [ ] Human review has been completed.
+        - [ ] Project status has been updated.
