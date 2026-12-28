@@ -1,0 +1,97 @@
+
+name: User Story Form
+description: Define a functional need from the user's perspective.
+title: "DAI-HU-NN - "
+
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User Story
+      description: Describe the need from the user's perspective.
+      value: |
+        **As a** ...
+
+        **I want** ...
+
+        **So that** ...
+    validations:
+      required: true
+
+  - type: input
+    id: epic
+    attributes:
+      label: Related Epic
+      description: Reference the applicable DAI-EP identifier.
+      placeholder: DAI-EP-XX
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Related Requirements
+      description: Reference the approved DAI-RF and DAI-RNF identifiers.
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-rules
+    attributes:
+      label: Business Rules
+      description: Reference applicable DAI-RN identifiers.
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Define verifiable acceptance criteria.
+      value: |
+        ### Scenario 1
+
+        - **Given** ...
+        - **When** ...
+        - **Then** ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and Constraints
+      description: Identify relevant exclusions and limitations.
+
+  - type: textarea
+    id: implementation-tasks
+    attributes:
+      label: Related Implementation Tasks
+      description: Reference the associated DAI-T identifiers.
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification Scenarios
+      description: Reference applicable DAI-EV identifiers.
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Record verification results during development.
+
+  - type: textarea
+    id: definition-of-done
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] Acceptance criteria have been satisfied.
+        - [ ] Associated requirements have been verified.
+        - [ ] Related implementation tasks are completed.
+        - [ ] Verification evidence has been recorded.
+        - [ ] Documentation has been updated.
+        - [ ] Human review has been completed.
